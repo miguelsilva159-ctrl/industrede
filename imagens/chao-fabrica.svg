@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 230">
+<g stroke="#9be2bd" stroke-width="3" fill="none"><path d="M300 42V92M110 92H490M110 92V130M235 92V130M365 92V130M490 92V130"/></g>
+<g fill="#102c32" stroke="#9be2bd" stroke-width="2"><rect x="245" y="12" width="110" height="55" rx="8"/><rect x="65" y="130" width="90" height="65" rx="7"/><rect x="190" y="130" width="90" height="65" rx="7"/><rect x="320" y="130" width="90" height="65" rx="7"/><rect x="445" y="130" width="90" height="65" rx="7"/></g>
+<g fill="#dcecf4" font-family="Arial" font-size="12" text-anchor="middle"><text x="300" y="44">CLP / PLC</text><text x="110" y="168">SENSOR</text><text x="235" y="168">MOTOR</text><text x="365" y="168">IHM</text><text x="490" y="168">ROBÔ</text></g>
+<g fill="#52c7e8"><circle cx="110" cy="145" r="5"/><circle cx="235" cy="145" r="5"/><circle cx="365" cy="145" r="5"/><circle cx="490" cy="145" r="5"/></g></svg>

@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Trabalho prático sobre arquitetura, cabeamento e protocolos de redes locais e industriais.">
+  <title>Redes Locais e Industriais | Arquitetura e Cabeamento</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topo" id="inicio">
+    <nav class="navegacao container" aria-label="Navegação principal">
+      <a class="marca" href="#inicio"><span class="marca-icone">⌁</span> REDES<span class="marca-clara">.IND</span></a>
+      <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+      <ul class="menu">
+        <li><a href="#objetivo">Objetivo</a></li>
+        <li><a href="#blocos">Tecnologias</a></li>
+        <li><a href="#estrutura">Estrutura física</a></li>
+        <li><a href="#sinais">Sinais</a></li>
+        <li><a href="#protocolo">Protocolo MAC</a></li>
+        <li><a href="#desempenho">Desempenho</a></li>
+      </ul>
+    </nav>
+
+    <div class="hero container">
+      <div class="hero-texto">
+        <span class="sobretitulo">ARQUITETURA • CABEAMENTO • PROTOCOLOS</span>
+        <h1>Redes locais e<br><span>industriais</span></h1>
+        <p>Uma visão organizada da infraestrutura física, da transmissão de sinais e da comunicação entre dispositivos, do ambiente corporativo ao chão de fábrica.</p>
+        <a class="botao" href="#objetivo">Explorar conteúdo <span>→</span></a>
+      </div>
+      <div class="hero-imagem">
+        <img src="imagens/rede-industrial.svg" alt="Ilustração de uma rede industrial conectando sensores, controlador e supervisório">
+        <div class="legenda-imagem">COMUNICAÇÃO CONECTADA</div>
+      </div>
+    </div>
+    <div class="hero-linha"></div>
+  </header>
+
+  <main>
+    
+
+    <section class="secao tecnologias" id="blocos">
+      <div class="container">
+        <div class="cabecalho-secao">
+          <div><span class="numero-secao">02 / ESCOPO</span><h2>Dois blocos de <span>tecnologias</span></h2></div>
+          <p>O roteiro propõe analisar redes corporativas padrão e tecnologias de comunicação industrial.</p>
+        </div>
+        <div class="blocos-grid">
+          <article class="bloco-card bloco-a">
+            <div class="bloco-topo"><span class="tag">BLOCO A</span><span class="bloco-numero">03 ITENS</span></div>
+            <img src="imagens/rede-corporativa.svg" alt="Ilustração de rede corporativa com computadores, roteador e conexão sem fio">
+            <h3>Redes corporativas<br>e locais</h3>
+            <ul>
+              <li><strong>Ethernet</strong><small>Padrão IEEE 802.3</small></li>
+              <li><strong>Wi-Fi</strong><small>Padrões IEEE 802.11</small></li>
+              <li><strong>Fibra Óptica</strong><small>Sistemas multimodo e monomodo</small></li>
+            </ul>
+          </article>
+          <article class="bloco-card bloco-b">
+            <div class="bloco-topo"><span class="tag">BLOCO B</span><span class="bloco-numero">14 GRUPOS / TECNOLOGIAS</span></div>
+            <img src="imagens/chao-fabrica.svg" alt="Ilustração de equipamentos de automação conectados em uma fábrica">
+            <h3>Redes e protocolos<br>industriais</h3>
+            <ul class="lista-dupla">
+              <li>Profinet, Ethernet/IP e Modbus RTU</li>
+              <li>Profibus DP, Profibus PA e HART / WirelessHART</li>
+              <li>Foundation Fieldbus (H1 e HSE), AS-i e IO-Link</li>
+              <li>DeviceNet, EtherCAT e Modbus TCP</li>
+              <li>CANopen, MQTT e OPC UA</li>
+              <li>CC-Link</li>
+            </ul>
+          </article>
+        </div>
+        <p class="nota-fonte">A lista acima reproduz o escopo de tecnologias indicado no documento-base.</p>
+      </div>
+    </section>
+
+    <section class="faixa-visual">
+      <div class="container faixa-grid">
+        <div>
+          <span class="numero-secao">ROTEIRO DE ANÁLISE</span>
+          <h2>Quatro dimensões para<br>entender cada rede.</h2>
+        </div>
+        <div class="faixa-itens">
+          <div><b>01</b><span>Estrutura física<br>e cabeamento</span></div>
+          <div><b>02</b><span>Interface elétrica<br>e sinais</span></div>
+          <div><b>03</b><span>Enlace de dados<br>e acesso ao meio</span></div>
+          <div><b>04</b><span>Parâmetros e<br>desempenho</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao criterio" id="estrutura">
+      <div class="container criterio-grid">
+        <div class="criterio-intro">
+          <span class="numero-secao">03.1 / CAMADA FÍSICA</span>
+          <h2>Estrutura física<br>e <span>cabeamento</span></h2>
+          <p>Identifique como os dispositivos são conectados fisicamente e quais meios permitem a comunicação.</p>
+          <img class="criterio-ilustra" src="imagens/cabos-conectores.svg" alt="Representação de cabo de par trançado, fibra óptica e conectores">
+        </div>
+        <div class="criterio-lista">
+          <article><span class="item-num">01</span><div><h3>Meio de transmissão</h3><p>Tipo de cabo ou meio utilizado: par trançado UTP/STP e categorias, cabo coaxial, par trançado dedicado com blindagem, fibra óptica multimodo/monomodo ou propagação RF sem fio.</p></div></article>
+          <article><span class="item-num">02</span><div><h3>Conectores padronizados</h3><p>Identificação e especificação dos conectores físicos, como RJ45, M12 industrial codificado, D-Sub 9 pinos, conectores ópticos LC/SC, bornes de rosca e conectores pré-moldados bicolores.</p></div></article>
+          <article><span class="item-num">03</span><div><h3>Topologias suportadas</h3><p>Verifique se a rede admite barramento linear, estrela, anel, árvore ou malha (mesh).</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao sinais" id="sinais">
+      <div class="container">
+        <div class="cabecalho-secao">
+          <div><span class="numero-secao">03.2 / CAMADA ELÉTRICA</span><h2>Interface elétrica e <span>transmissão de sinais</span></h2></div>
+          <p>Observe como a informação é representada e quais cuidados elétricos são necessários para manter a comunicação.</p>
+        </div>
+        <div class="sinais-grid">
+          <article class="sinal-card">
+            <div class="sinal-icone">∿</div><span class="mini-num">01</span>
+            <h3>Sinalização e níveis</h3>
+            <p>Padrão de sinal elétrico ou óptico utilizado. Exemplos do roteiro: RS-485 diferencial, laço de corrente 4–20 mA, Bell 202 FSK, NRZ, Manchester II, níveis de tensão Ethernet e pulsos de luz.</p>
+          </article>
+          <article class="sinal-card">
+            <div class="sinal-icone"></div><span class="mini-num">02</span>
+            <h3>Alimentação pelo barramento</h3>
+            <p>Informe se energia e dados compartilham o mesmo par de fios, como em AS-i, Profibus PA, Fieldbus H1 e PoE, ou se a alimentação exige infraestrutura separada.</p>
+          </article>
+          <article class="sinal-card">
+            <div class="sinal-icone"></div><span class="mini-num">03</span>
+            <h3>Isolação e proteção contra ruídos</h3>
+            <p>Descreva blindagem (shield), aterramento, imunidade à interferência eletromagnética (EMI) e técnicas para áreas classificadas, como segurança intrínseca e FISCO.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao mac" id="protocolo">
+      <div class="container mac-grid">
+        <div>
+          <span class="numero-secao">03.3 / ENLACE DE DADOS</span>
+          <h2>Protocolo de enlace<br>e <span>acesso ao meio</span></h2>
+          <p class="mac-intro">Esta etapa descreve como os nós compartilham o canal de comunicação e como as mensagens são organizadas.</p>
+          <img src="imagens/pacote-dados.svg" alt="Diagrama de um quadro de dados dividido em campos" class="pacote-img">
+        </div>
+        <div class="mac-itens">
+          <article><span>01</span><div><h3>Método de acesso ao meio</h3><p>Explique como os nós coordenam as transmissões para evitar ou gerenciar colisões. Exemplos indicados: Mestre–Escravo e CSMA/CD.</p></div></article>
+          <article><span>02</span><div><h3>Estrutura do quadro ou mensagem</h3><p>Apresente os campos da mensagem: delimitadores de início/fim, endereços de origem e destino, payload (dados úteis) e mecanismos de verificação de erros, como CRC ou paridade.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao desempenho" id="desempenho">
+      <div class="container">
+        <div class="cabecalho-secao">
+          <div><span class="numero-secao">03.4 / OPERAÇÃO</span><h2>Parâmetros operacionais<br>e <span>desempenho</span></h2></div>
+          <p>Compare os limites e o comportamento de cada tecnologia nas condições de aplicação previstas.</p>
+        </div>
+        <div class="desempenho-grid">
+          <article><div class="parametro-icon"></div><h3>Taxa de transmissão</h3><p>Registre as velocidades padrão suportadas, de kbps a Gbps, considerando baud rate ou largura de banda.</p></article>
+          <article><div class="parametro-icon"></div><h3>Distância máxima</h3><p>Indique o comprimento máximo do cabo ou segmento sem repetidores ou acopladores.</p></article>
+          <article><div class="parametro-icon"></div><h3>Determinismo e tempo de ciclo</h3><p>Classifique a rede como determinística ou não determinística e justifique com base na aplicação e no tempo de resposta.</p></article>
+          <article><div class="parametro-icon"></div><h3>Pirâmide da automação</h3><p>Identifique o nível de atuação: sensores e atuadores, controle e processos, supervisão ou integração IIoT/nuvem.</p></article>
+        </div>
+      </div>
+    </section>
+
+
+  </main>
+
+  <footer>
+    <div class="container rodape">
+      <a class="marca" href="#inicio">REDES<span class="marca-clara">.IND</span></a>
+      <p>Arquitetura, cabeamento e protocolos de redes locais e industriais.</p>
+      <a href="#inicio" class="voltar">Voltar ao início ↑</a>
+    </div>
+  </footer>
+
+</body>
+</html>

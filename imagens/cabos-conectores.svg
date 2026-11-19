@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 250">
+<g font-family="Arial" fill="#dcecf4" font-size="12"><text x="20" y="24">PAR TRANÇADO</text><text x="20" y="105">FIBRA ÓPTICA</text><text x="20" y="187">CABO BLINDADO</text></g>
+<g fill="none" stroke-width="5" stroke-linecap="round"><path d="M25 50 C70 25 90 75 135 50 S200 25 245 50" stroke="#52c7e8"/><path d="M25 58 C70 83 90 33 135 58 S200 83 245 58" stroke="#9be2bd"/><path d="M25 130H245" stroke="#52c7e8"/><path d="M25 138H245" stroke="#d8f4ff" stroke-width="2"/><path d="M25 212H245" stroke="#9be2bd"/><path d="M25 220H245" stroke="#6d8799" stroke-width="2"/></g>
+<g fill="#173c52" stroke="#52c7e8" stroke-width="2"><rect x="250" y="38" width="55" height="32" rx="4"/><rect x="250" y="117" width="55" height="32" rx="4"/><rect x="250" y="199" width="55" height="32" rx="4"/></g>
+<g fill="#9be2bd"><rect x="305" y="44" width="15" height="20" rx="2"/><rect x="305" y="123" width="15" height="20" rx="2"/><rect x="305" y="205" width="15" height="20" rx="2"/></g>
+<g font-family="Arial" fill="#91aabd" font-size="10"><text x="340" y="58">UTP / STP</text><text x="340" y="138">MULTIMODO / MONOMODO</text><text x="340" y="219">SHIELD / BLINDAGEM</text></g></svg>
