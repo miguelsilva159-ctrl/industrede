@@ -11,8 +11,8 @@ html {
 
 body {
     font-family: Arial, sans-serif;
-    background-color: #d1d0d0;
-    color: #222;
+    background-color: #242e41;
+    color: #858585;
     line-height: 1.6;
 }
 
@@ -92,3 +92,8 @@ body {
 .hero h1 {
     font-size: 42px;
     line-height: 1.2;}
+
+    img{
+        height: 210px;
+        
+    }

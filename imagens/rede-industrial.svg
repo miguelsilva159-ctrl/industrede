@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 430">
-<defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#1b6b83"/><stop offset="1" stop-color="#153c55"/></linearGradient><filter id="s"><feGaussianBlur stdDeviation="8"/></filter></defs>
-<ellipse cx="310" cy="350" rx="235" ry="28" fill="#000" opacity=".25" filter="url(#s)"/>
-<g fill="none" stroke="#52c7e8" stroke-width="3" opacity=".8"><path d="M310 185 L135 92 M310 185 L485 92 M310 185 L135 300 M310 185 L485 300"/><path d="M135 92 L135 300 M485 92 L485 300" stroke-dasharray="5 8"/></g>
-<g fill="#0e2538" stroke="#52c7e8" stroke-width="2"><rect x="245" y="135" width="130" height="100" rx="12"/><rect x="80" y="48" width="110" height="78" rx="10"/><rect x="430" y="48" width="110" height="78" rx="10"/><rect x="80" y="260" width="110" height="78" rx="10"/><rect x="430" y="260" width="110" height="78" rx="10"/></g>
-<g fill="#9be2bd"><circle cx="275" cy="163" r="5"/><circle cx="292" cy="163" r="5"/><circle cx="309" cy="163" r="5"/><circle cx="326" cy="163" r="5"/><circle cx="343" cy="163" r="5"/></g>
-<g fill="#dcecf4" font-family="Arial" text-anchor="middle"><text x="310" y="195" font-size="14" font-weight="bold">CONTROLADOR</text><text x="135" y="84" font-size="12">SENSOR</text><text x="485" y="84" font-size="12">IHM</text><text x="135" y="296" font-size="12">ACIONAMENTO</text><text x="485" y="296" font-size="12">SUPERVISÃO</text></g>
-<g fill="#52c7e8"><circle cx="135" cy="92" r="4"/><circle cx="485" cy="92" r="4"/><circle cx="135" cy="300" r="4"/><circle cx="485" cy="300" r="4"/></g>
-<text x="310" y="395" fill="#91b9cb" font-family="Arial" font-size="11" text-anchor="middle" letter-spacing="3">REDE DE AUTOMAÇÃO INDUSTRIAL</text></svg>
