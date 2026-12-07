@@ -233,12 +233,215 @@
          
   </main>
 
-  <footer>
+  
+<section >
+    <div class="container">
+
+        <article>
+     <h2> Arquitetura, Cabeamento e Protocolo de Rede Industrial Modbus RTU </h2>
+
+   </article>
+  <br><br>
+    </div>
+</section>
+
+
+<section >
+    <div class="container">
+
+        <article>
+<h3>Visão geral do Modbus Serial
+O Modbus Serial permite a comunicação entre equipamentos industriais por meio de uma conexão serial. O estudo está dividido em dois eixos:</h3>
+
+      </article>
+
+    </div>
+</section>
+
+<section >
+    <div class="container">
+
+        <article>
+<h3>Eixo principal — Modbus RTU
+Analisa o meio físico RS-485 e RS-232, a estrutura dos quadros, os registradores, os códigos de função e o tratamento de erros.</h3>
+</article>
+
+    </div>
+</section>
+<br>
+
+Eixo complementar — Modbus ASCII
+Apresenta a codificação em caracteres ASCII, os delimitadores de mensagem e o método de verificação de erros LRC, comparando essas características com o modo RTU.
+
+<p>Estrutura física e cabeamento
+3.1 Meio de transmissão
+Nas redes Modbus RTU que utilizam RS-485, é recomendado o uso de cabo de par trançado blindado, conhecido como STP, com impedância característica nominal de 120 Ω.</p>
+
+<p>O par trançado transporta os sinais diferenciais. <br>
+A blindagem auxilia na redução de interferências eletromagnéticas. <br>
+Derivações, chamadas de stubs, devem ser evitadas ou mantidas dentro dos limites recomendados para a instalação. <br>
+A bitola do cabo deve ser escolhida conforme as especificações dos equipamentos e da instalação. <br>
+<h3>Conectores padronizados</h3> <br><br>
+<h3>Conector	Descrição	Sinais</h3> <br> <br>
+<p>Bornes de rosca ou mola	Conectores de 2 ou 3 vias utilizados em equipamentos de campo.	A, B e GND, quando disponível.</p> <br>
+<p>DB9	Conector D-Sub de 9 pinos utilizado em algumas interfaces seriais.	A pinagem depende do equipamento.</p>
+<p>RJ45	Conector físico utilizado em determinados equipamentos com comunicação serial.	A pinagem depende do fabricante.</p>
+3.3 Topologias suportadas
+RS-485: utiliza uma topologia de barramento linear multiponto, também conhecida como daisy-chain. Os dispositivos são conectados ao longo de uma linha principal.</p>
+
+RS-232: utiliza uma ligação ponto a ponto entre dois equipamentos.
+
+O padrão RS-485 permite até 32 cargas unitárias padrão por segmento sem repetidores, conforme a especificação apresentada no roteiro. O endereçamento lógico pode alcançar até 247 dispositivos.
+
+4. Interface elétrica e transmissão de sinais
+4.1 Sinalização e níveis elétricos
+O RS-485 utiliza transmissão diferencial por meio das linhas A e B, também identificadas em alguns equipamentos como D+ e D-. Na configuração de dois fios, a comunicação é half-duplex, ou seja, os equipamentos alternam os momentos de transmissão e recepção.
+
+O RS-232 utiliza níveis de tensão referenciados ao terra e normalmente estabelece uma comunicação ponto a ponto.
+
+4.2 Terminação e polarização do barramento
+Os resistores de terminação de 120 Ω são instalados nas duas extremidades físicas do barramento. Eles reduzem as reflexões do sinal que podem prejudicar a comunicação.
+
+Os resistores de polarização, também chamados de bias ou fail-safe, mantêm um nível lógico definido quando o barramento está ocioso.
+
+4.3 Alimentação pelo barramento
+O Modbus RTU padrão não transporta alimentação elétrica pelo mesmo par utilizado para os dados. Portanto, os dispositivos de campo precisam de uma fonte de alimentação separada.
+
+4.4 Isolação e proteção contra ruídos
+Em ambientes industriais, devem ser consideradas a blindagem do cabo, o aterramento em ponto único para reduzir laços de terra (ground loops), a isolação galvânica e a proteção contra interferência eletromagnética (EMI).
+
+5. Protocolo de enlace e acesso ao meio
+5.1 Método de acesso ao meio
+O Modbus RTU utiliza uma arquitetura mestre-escravo, também descrita como cliente-servidor. O mestre inicia as solicitações e os escravos respondem às mensagens recebidas.
+
+Os endereços individuais dos escravos vão de 1 a 247.
+O endereço 0 é utilizado para mensagens broadcast, direcionadas a todos os dispositivos.
+O mestre controla a sequência de comunicação.
+5.2 Sincronismo e delimitação de quadros
+O modo RTU utiliza codificação binária pura. A separação dos quadros é identificada por intervalos de silêncio no barramento.
+
+t3.5: intervalo mínimo de 3,5 tempos de caractere para indicar o início ou o fim de um quadro.
+t1.5: intervalo máximo de 1,5 tempo de caractere entre bytes consecutivos de um mesmo quadro.
+5.3 Estrutura do quadro RTU
+O quadro Modbus RTU é composto por quatro campos principais:
+
+Endereço do escravo: 1 byte que identifica o dispositivo.
+Código de função: 1 byte que indica a operação solicitada.
+Campo de dados: quantidade variável de bytes com os parâmetros ou valores da operação.
+CRC-16: 2 bytes utilizados para verificar a integridade da mensagem.
+O CRC-16 utiliza um cálculo cíclico para detectar alterações nos dados transmitidos. Seus dois bytes são enviados na ordem little-endian.
+
+6. Camada de aplicação: modelo de dados, registradores e funções
+6.1 Mapa de memória e tabelas Modbus
+O modelo Modbus apresenta quatro tipos clássicos de dados, com diferentes tamanhos e permissões de acesso.
+
+Tipo de dado	Tamanho	Acesso
+Coils	1 bit	Leitura e escrita
+Discrete Inputs	1 bit	Somente leitura
+Input Registers	16 bits	Somente leitura
+Holding Registers	16 bits	Leitura e escrita
+É necessário diferenciar o endereço lógico apresentado em documentações do endereço utilizado no protocolo. Algumas referências utilizam numeração iniciada em 1 (1-based), enquanto o endereço transmitido pode utilizar índice iniciado em 0 (0-based).
+
+6.2 Representação de valores de 32 bits
+Valores de 32 bits, como inteiros longos ou números de ponto flutuante IEEE 754, ocupam dois registradores consecutivos de 16 bits. A interpretação depende da ordem dos bytes e das palavras, conhecida como endianness e word swap.
+
+6.3 Códigos de função principais
+Código	Nome da função	Operação
+0x01	Read Coils	Leitura de coils.
+0x02	Read Discrete Inputs	Leitura de entradas discretas.
+0x03	Read Holding Registers	Leitura de holding registers.
+0x04	Read Input Registers	Leitura de input registers.
+0x05	Write Single Coil	Escrita de uma coil.
+0x06	Write Single Register	Escrita de um registrador.
+0x0F	Write Multiple Coils	Escrita de várias coils.
+0x10	Write Multiple Registers	Escrita de vários registradores.
+6.4 Tratamento de exceções
+Quando ocorre um erro durante uma solicitação, o escravo pode enviar uma resposta de exceção. O código de função dessa resposta corresponde ao código original acrescido de 0x80.
+
+Código	Significado
+01	Função ilegal.
+02	Endereço de dados ilegal.
+03	Valor de dados ilegal.
+04	Falha no dispositivo escravo.
+7. Parâmetros operacionais, desempenho e segurança
+7.1 Configuração serial e taxa de transmissão
+A interface UART utiliza parâmetros que precisam ser compatíveis entre o mestre e os escravos:
+
+8 bits de dados;
+paridade Even, Odd ou None;
+1 ou 2 bits de parada (stop bits);
+taxas de transmissão indicadas no roteiro entre 9.600 bps e 115.200 bps.
+7.2 Distância máxima
+A distância máxima de comunicação depende da taxa de transmissão e das condições físicas do cabo. Em geral, quanto maior a velocidade de transmissão, menor tende a ser a distância possível. O roteiro indica alcance de até 1.200 metros em baixas taxas de transmissão.
+
+7.3 Determinismo e tempo de ciclo
+O comportamento da rede é controlado pelo ciclo de varredura (polling) do mestre. O mestre consulta os dispositivos em sequência. O tempo de ciclo depende da quantidade de dispositivos, do tamanho das mensagens, da velocidade de transmissão e dos tempos de resposta.
+
+Timeout: tempo de espera por uma resposta antes de considerar que houve demora ou falha.
+Retries: novas tentativas de transmissão quando uma resposta não chega corretamente.
+Pirâmide da automação: o Modbus RTU pode ser utilizado na comunicação com dispositivos do nível de campo, como sensores e atuadores, e equipamentos de controle.
+7.4 Vulnerabilidades e segurança cibernética
+O Modbus RTU não possui autenticação nem criptografia nativas. Isso significa que um barramento físico exposto pode permitir a observação da comunicação ou tentativas de injeção de comandos por pessoas que tenham acesso à rede.
+
+As medidas de proteção incluem controle de acesso físico, proteção da infraestrutura, segmentação da rede e monitoramento da comunicação industrial.
+
+8. Introdução ao Modbus ASCII e comparação técnica com RTU
+8.1 Fundamentos do Modbus ASCII
+No modo ASCII, cada byte da mensagem é convertido em dois caracteres ASCII que representam seus dígitos hexadecimais.
+
+O caractere dois-pontos (:) corresponde a 0x3A e indica o início da mensagem.
+Os caracteres CR/LF correspondem a 0x0D 0x0A e indicam o final da mensagem.
+O roteiro indica tolerância de até 1 segundo entre caracteres.
+A verificação de integridade utiliza LRC (Longitudinal Redundancy Check).
+8.2 Tabela comparativa: RTU versus ASCII
+Característica	Modbus RTU	Modbus ASCII
+Codificação	Binária pura.	Cada byte é representado por dois caracteres ASCII hexadecimais.
+Delimitação	Intervalos de silêncio, como t3.5 e t1.5.	Início com dois-pontos e final com CR/LF.
+Tamanho da mensagem	Geralmente mais compacto.	Maior, pois cada byte é representado por dois caracteres.
+Eficiência de transmissão	Maior eficiência de vazão.	Menor eficiência devido ao volume maior de caracteres.
+Detecção de erros	CRC-16.	LRC.
+Enquadramento	Baseado em temporização.	Baseado em delimitadores explícitos.
+O Modbus RTU utiliza uma representação compacta dos dados. O Modbus ASCII utiliza caracteres legíveis e delimitadores explícitos, mas necessita transmitir mais caracteres para representar a mesma informação.
+
+9. Estudo de caso: decodificação prática de quadro
+O estudo de caso proposto consiste na montagem e decodificação de uma requisição do mestre e uma resposta do escravo, em hexadecimal, utilizando a função 0x03 (Read Holding Registers).
+
+9.1 Campos da requisição
+Endereço do escravo: identifica o equipamento consultado.
+Código de função: 0x03, utilizado para leitura de Holding Registers.
+Dados: contêm o endereço inicial e a quantidade de registradores solicitados.
+CRC-16: verifica a integridade da requisição.
+9.2 Campos da resposta
+Endereço do escravo: identifica o equipamento que respondeu.
+Código de função: 0x03 em uma resposta normal.
+Dados: apresentam a quantidade de bytes e os valores dos registradores lidos.
+CRC-16: verifica a integridade da resposta.
+9.3 Etapas de validação
+Separar os bytes de endereço, função, dados e CRC.
+Confirmar se a função corresponde à leitura de Holding Registers.
+Interpretar os dados de acordo com a estrutura da requisição ou resposta.
+Calcular o CRC-16 de cada quadro.
+Verificar se os bytes do CRC estão na ordem little-endian.
+Comparar o CRC calculado com o valor transmitido.
+Observação: o roteiro do trabalho não fornece uma sequência hexadecimal específica para a requisição e a resposta. Por esse motivo, os valores devem ser definidos durante a execução prática, sem atribuir dados fictícios ao exemplo.
+
+10. Conclusão
+O Modbus RTU é um protocolo de comunicação serial utilizado em sistemas industriais para permitir a troca organizada de informações entre um mestre e dispositivos escravos. Seu funcionamento depende da escolha adequada do meio físico, da instalação do barramento, da configuração serial e da interpretação correta dos quadros.
+
+O conhecimento das tabelas de dados, dos códigos de função e das respostas de exceção permite compreender como os equipamentos disponibilizam informações e recebem comandos. A comparação com o Modbus ASCII demonstra duas formas diferentes de codificar e delimitar mensagens seriais.
+
+A ausência de autenticação e criptografia nativas reforça a necessidade de proteger o acesso físico e lógico à infraestrutura industrial.
+
+Trabalho prático — Arquitetura, Cabeamento e Protocolo de Rede Industrial Modbus RTU.
+
+
+<footer>
     <div class="container rodape">
       <a class="marca" href="#inicio">REDES<span class="marca-clara"> INDUSTRIAIS / COLABORATIVAS</span></a>
       <p>Arquitetura, cabeamento e protocolos de redes locais e industriais.</p>
       <a href="#inicio" class="voltar">Voltar ao início ↑</a>
-    </div>
+    </div>  
+
   </footer>
 
 </body>
